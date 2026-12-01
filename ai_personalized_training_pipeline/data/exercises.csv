@@ -1,0 +1,16 @@
+exercise_id,name,category,level,minutes,calories_burn_est,equipment,impact,muscle_group
+E001,Brisk walking,cardio,beginner,25,110,none,low,full_body
+E002,Bodyweight squat,strength,beginner,15,70,none,moderate,legs
+E003,Wall push-up,strength,beginner,12,40,none,low,upper_body
+E004,Glute bridge,strength,beginner,12,45,mat,low,glutes
+E005,Stationary cycling,cardio,beginner,25,180,cycle,low,legs
+E006,Jogging,cardio,intermediate,25,240,none,high,full_body
+E007,Push-up,strength,intermediate,15,80,none,moderate,upper_body
+E008,Dumbbell row,strength,intermediate,18,90,dumbbells,moderate,back
+E009,Plank,core,beginner,3,15,mat,moderate,core
+E010,Yoga flow,mobility,beginner,25,80,mat,low,full_body
+E011,Lunges,strength,intermediate,15,75,none,moderate,legs
+E012,Swimming,cardio,intermediate,30,250,pool,low,full_body
+E013,Jump rope,cardio,advanced,15,200,rope,high,full_body
+E014,Deadlift,strength,advanced,20,140,barbell,high,back
+E015,Stretching,mobility,beginner,10,25,mat,low,full_body
